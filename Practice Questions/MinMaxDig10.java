@@ -2,7 +2,7 @@
 
 import java.util.Scanner;
 
-class PalindromeNo9 
+class MinMaxDig10 
 {
   
   public static void main(String a[])

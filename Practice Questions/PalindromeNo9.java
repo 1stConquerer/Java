@@ -1,7 +1,7 @@
 // check whether the given number is palindrome 
 import java.util.Scanner;
 
-class PalindromeNo9 
+class PalindromeNo18
 {
   
   public static void main(String a[])
