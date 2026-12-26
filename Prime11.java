@@ -1,4 +1,4 @@
-// check whether the given number is palindrome 
+// Check whether the given number is prime 
 import java.util.Scanner;
 
 class Prime11 
@@ -12,7 +12,7 @@ class Prime11
    int count = 0 ;
    int i = 2;
   
-  while(i<number/2)
+  while(i<=number/2)
    {
       if (number%i == 0 )
       count++;
