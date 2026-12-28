@@ -28,5 +28,12 @@ class Array4Objects
         System.out.println(arr[i].name+" : "+arr[i].roll);
       }
       
+      // Printing using Enhanced for loop 
+      System.out.println("\nPrinting using enhanced for loop -> \n");
+
+      for (Student i : arr)
+      {
+        System.out.println(i.name+" : "+i.roll);
+      }
     }
 }
