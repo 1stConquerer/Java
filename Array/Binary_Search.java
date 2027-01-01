@@ -1,5 +1,5 @@
 // needs a sorted array 
-class Binary_Search 
+class Binary_search 
 {
     public static void main(String []a)
     {
